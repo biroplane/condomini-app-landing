@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme static {
+  --font-sans: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque', 'Hanken Grotesk', ui-sans-serif, sans-serif;
+  --color-petrol-50: #eef4fa;
+  --color-petrol-100: #d9e6f3;
+  --color-petrol-200: #b5cde6;
+  --color-petrol-300: #86aad0;
+  --color-petrol-400: #5a86b8;
+  --color-petrol-500: #3b6a9d;
+  --color-petrol-600: #2a5a8c;
+  --color-petrol-700: #1f4a76;
+  --color-petrol-800: #193c5f;
+  --color-petrol-900: #152f4a;
+  --color-petrol-950: #0c1c2e;
+
+  --color-ink: #0e1c2b;
+  --color-sun: #f4b942;
+  --color-paper: #f2f5f9;
+}
+
+:root {
+  --ui-primary: var(--ui-color-primary-600);
+  --ui-bg: var(--color-paper);
+  --ui-radius: 0.5rem;
+  --ui-text-muted: #475569; /* slate-600: ≥4.5:1 su paper e bianco */
+}
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.025em; }
+.tnum { font-variant-numeric: tabular-nums; }

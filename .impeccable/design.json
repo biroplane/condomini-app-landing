@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T13:24:29.202Z",
+  "title": "Design System: Millesimo",
+  "extensions": {
+    "colorMeta": {
+      "cielo-deep": {
+        "role": "primary",
+        "displayName": "Cielo profondo",
+        "canonical": "#1f4a76",
+        "tonalRamp": [
+          "#152f4a",
+          "#193c5f",
+          "#1f4a76",
+          "#2a5a8c",
+          "#5a86b8",
+          "#86aad0",
+          "#b5cde6",
+          "#d9e6f3"
+        ]
+      },
+      "cielo": {
+        "role": "primary",
+        "displayName": "Cielo",
+        "canonical": "#2a5a8c",
+        "tonalRamp": [
+          "#152f4a",
+          "#193c5f",
+          "#1f4a76",
+          "#2a5a8c",
+          "#5a86b8",
+          "#86aad0",
+          "#b5cde6",
+          "#d9e6f3"
+        ]
+      },
+      "miele": {
+        "role": "secondary",
+        "displayName": "Miele",
+        "canonical": "#f4b942",
+        "tonalRamp": [
+          "#5c3f06",
+          "#7d5609",
+          "#a87310",
+          "#d09628",
+          "#f4b942",
+          "#f7c967",
+          "#fadb97",
+          "#fdefcb"
+        ]
+      },
+      "notte": {
+        "role": "neutral",
+        "displayName": "Notte",
+        "canonical": "#0e1c2b",
+        "tonalRamp": [
+          "#0e1c2b",
+          "#1f3238",
+          "#34484e",
+          "#4d6066",
+          "#6f8187",
+          "#97a6aa",
+          "#c3cdcf",
+          "#e8eced"
+        ]
+      },
+      "carta": {
+        "role": "neutral",
+        "displayName": "Carta",
+        "canonical": "#f2f5f9",
+        "tonalRamp": [
+          "#2a3038","#434b56","#636d79","#88919b","#aeb6bf","#cdd3da","#e3e8ee","#f2f5f9"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Solo il titolo della hero."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Titoli di sezione."
+      }
+    },
+    "shadows": [
+      {
+        "name": "pannello-sospeso",
+        "value": "0 25px 50px -12px rgb(14 28 43 / 0.3)",
+        "purpose": "Solo il pannello demo nella hero."
+      }
+    ],
+    "motion": [
+      {
+        "name": "barra-ripartizione",
+        "value": "transform 300ms ease-out",
+        "purpose": "Riempimento delle barre al cambio di importo o tabella; disattivato con prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Pulsante primario",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Azione principale sui fondi chiari.",
+      "html": "<button class=\"ds-btn-primary\">Prova 14 giorni gratis</button>",
+      "css": ".ds-btn-primary{background:#2a5a8c;color:#fff;padding:12px 24px;border:0;border-radius:8px;font:600 16px Hanken Grotesk,sans-serif;cursor:pointer;transition:background .2s}.ds-btn-primary:hover{background:#1f4a76}.ds-btn-primary:focus-visible{outline:2px solid #2a5a8c;outline-offset:2px}"
+    },
+    {
+      "name": "Pulsante accento",
+      "kind": "button",
+      "refersTo": "button-accent",
+      "description": "CTA sui fondi scuri.",
+      "html": "<button class=\"ds-btn-accent\">Prova gratis</button>",
+      "css": ".ds-btn-accent{background:#f4b942;color:#0e1c2b;padding:12px 24px;border:0;border-radius:8px;font:600 16px Hanken Grotesk,sans-serif;cursor:pointer;transition:background .2s}.ds-btn-accent:hover{background:#f4b942e6}.ds-btn-accent:focus-visible{outline:2px solid #fff;outline-offset:2px}"
+    },
+    {
+      "name": "Pulsante outline su scuro",
+      "kind": "button",
+      "refersTo": "button-outline-on-dark",
+      "description": "Azione secondaria sul fondo Cielo profondo.",
+      "html": "<button class=\"ds-btn-outline\">Guarda come funziona</button>",
+      "css": ".ds-btn-outline{background:transparent;color:#fff;padding:12px 24px;border:1px solid #ffffff99;border-radius:8px;font:500 16px Hanken Grotesk,sans-serif;cursor:pointer;transition:background .2s}.ds-btn-outline:hover{background:#ffffff1a}.ds-btn-outline:focus-visible{outline:2px solid #fff;outline-offset:2px}"
+    },
+    {
+      "name": "Barra di ripartizione",
+      "kind": "custom",
+      "description": "Riga di unità con barra millesimale e importo.",
+      "html": "<div class=\"ds-row\"><span class=\"ds-u\">Int. 3</span><div class=\"ds-track\"><div class=\"ds-fill\"></div></div><span class=\"ds-m\">165‰</span><strong class=\"ds-amt\">1.386,00 €</strong></div>",
+      "css": ".ds-row{display:grid;grid-template-columns:4.5rem 1fr 3.5rem 6.5rem;align-items:center;gap:12px;font:16px Hanken Grotesk,sans-serif;color:#0e1c2b}.ds-u{font-weight:600;font-size:14px}.ds-track{height:10px;border-radius:9999px;background:#d9e6f3}.ds-fill{height:100%;width:100%;transform:scaleX(.72);transform-origin:left;border-radius:9999px;background:#2a5a8c;transition:transform .3s ease-out}.ds-m,.ds-amt{font-variant-numeric:tabular-nums;text-align:right}.ds-m{font-size:12px;color:#475569}"
+    },
+    {
+      "name": "Pannello demo",
+      "kind": "card",
+      "refersTo": "card-demo",
+      "description": "Pannello bianco sospeso sul fondo pieno.",
+      "html": "<div class=\"ds-card\"><p class=\"ds-cl\">Spesa da ripartire</p><p class=\"ds-cv\">8.400,00 €</p></div>",
+      "css": ".ds-card{background:#fff;color:#0e1c2b;border-radius:16px;padding:28px;box-shadow:0 25px 50px -12px rgb(14 28 43/.3);font-family:Hanken Grotesk,sans-serif}.ds-cl{margin:0;font-size:14px;font-weight:500;color:#475569}.ds-cv{margin:0;font:800 36px Bricolage Grotesque,sans-serif;letter-spacing:-.025em;font-variant-numeric:tabular-nums}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Lo studio ben tenuto",
+    "overview": "Una landing da studio professionale ordinato: superfici piene, tabelle leggibili e un tono rassicurante. Il colore pieno fa da fondo ai momenti di decisione; il resto è chiaro e quieto. L'elemento memorabile è la demo di ripartizione nella hero.",
+    "keyCharacteristics": [
+      "Blocchi di colore pieno alternati a sezioni chiare, un solo accento (Miele) per l'azione.",
+      "Titoli in grotesque ampio e pesante, corpo in sans neutra.",
+      "Cifre sempre tabulari dove compaiono importi o millesimi.",
+      "Raggi fermi: 8px sui controlli, 16px sui pannelli."
+    ],
+    "rules": [
+      {
+        "name": "The One Warm Voice Rule",
+        "body": "Miele compare solo come azione o conferma sui fondi scuri.",
+        "section": "colors"
+      },
+      {
+        "name": "The Text-On-Color Rule",
+        "body": "Sui fondi colorati il testo secondario deriva dal bianco con opacità, mai da un grigio.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Importi, millesimi e conteggi usano cifre tabulari.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Carte e form non hanno ombra; usano bordo sottile o fondo bianco su Carta.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do usare Cielo profondo (#1f4a76) per i fondi pieni e Cielo (#2a5a8c) per le azioni sui fondi chiari.",
+      "Do tenere Miele (#f4b942) solo su fondi scuri, come azione o conferma.",
+      "Do usare cifre tabulari per ogni importo e millesimo.",
+      "Do dare ai controlli raggio 8px e ai pannelli 16px.",
+      "Do verificare ≥4,5:1 sul testo su fondo colorato."
+    ],
+    "donts": [
+      "Don't usare sfumature, testo sfumato, vetro o ombre decorative.",
+      "Don't usare un blu elettrico o un giallo saturo: sono stati scartati come poco professionali.",
+      "Don't usare Miele su fondi chiari né testo bianco su un pulsante bianco.",
+      "Don't centrare i titoli di sezione."
+    ]
+  }
+}
