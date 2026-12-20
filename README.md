@@ -2,7 +2,7 @@
 
 Landing page in italiano per **Millesimo**, un SaaS che aiuta gli amministratori di condominio a gestire le unità immobiliari, ripartire le spese per tabella millesimale e automatizzare rate, solleciti e rendiconto.
 
-> Nome, prezzo (0,90 € per unità al mese) e claim su GDPR, backup e funzioni sono **segnaposto non confermati**. Vedi [PRODUCT.md](PRODUCT.md).
+> Nome, prezzo (taglie S/M/L/XL per condominio, 2–30 € al mese, fatturazione annuale) e claim su GDPR, backup e funzioni sono **segnaposto non confermati**. Vedi [PRODUCT.md](PRODUCT.md).
 
 ## Stack
 
