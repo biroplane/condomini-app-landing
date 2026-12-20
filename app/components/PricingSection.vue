@@ -27,7 +27,7 @@ const included = [
           </li>
         </ul>
       </div>
-      <div class="rounded-2xl bg-white p-7 text-ink">
+      <div class="rounded-lg bg-white p-7 text-ink">
         <table class="w-full text-left">
           <caption class="sr-only">Prezzo mensile per condominio secondo la taglia</caption>
           <thead class="text-sm text-muted">

@@ -41,9 +41,9 @@ typography:
     fontWeight: 600
     lineHeight: 1.4
 rounded:
-  md: "8px"
-  card: "16px"
-  full: "9999px"
+  md: "4px"
+  card: "8px"
+  bar: "2px"
 spacing:
   sm: "12px"
   md: "24px"
@@ -86,7 +86,7 @@ Niente sfumature, niente vetro, niente ombre decorative. La profondità viene da
 - Blocchi di colore pieno alternati a sezioni chiare, un solo accento (Miele) per l'azione.
 - Titoli in grotesque ampio e pesante, corpo in sans neutra.
 - Cifre sempre tabulari dove compaiono importi o millesimi.
-- Raggi fermi: 8px sui controlli, 16px sui pannelli.
+- Raggi appena accennati: 4px sui controlli, 8px sui pannelli.
 
 ## Colors
 
@@ -144,21 +144,21 @@ Piatto per default: la profondità viene dal contrasto tra fondi pieni e superfi
 
 ## Shapes
 
-Forme ferme e rettilinee. Controlli a 8px (`--ui-radius: 0.5rem`), pannelli a 16px, binari delle barre dati completamente arrotondati. I passi usano un filetto superiore di 4px in Cielo invece di una carta.
+Forme ferme e rettilinee. Controlli a 4px (`--ui-radius: 0.25rem`), pannelli a 8px, binari delle barre dati a 2px. Gli angoli si vedono appena: servono a togliere durezza, non a dare morbidezza. I passi usano un filetto superiore di 4px in Cielo invece di una carta.
 
 ## Components
 
 ### Buttons
-- **Shape:** raggio 8px, dimensione `xl` nei CTA di sezione.
+- **Shape:** raggio 4px, dimensione `xl` nei CTA di sezione.
 - **Primary:** Cielo (#2a5a8c) con testo bianco, sui fondi chiari (prezzo, iscrizione).
 - **Accent:** Miele con testo Notte, sui fondi scuri (header e hero).
 - **Outline su fondo scuro:** sfondo trasparente, testo bianco, bordo bianco al 60%; al passaggio si schiarisce con bianco al 10%.
 - **Focus:** contorno bianco sui fondi scuri, contorno di sistema sui chiari.
 
 ### Cards / Containers
-- **Pannello demo:** bianco, raggio 16px, padding 20px (28px da 640px), ombra sospesa.
+- **Pannello demo:** bianco, raggio 8px, padding 20px (28px da 640px), ombra sospesa.
 - **Carte funzione:** UPageCard in variante outline, icona Cielo, titolo in Bricolage 700.
-- **Form:** pannello bianco a 16px, campi `xl` a tutta larghezza.
+- **Form:** pannello bianco a 8px, campi `xl` a tutta larghezza.
 
 ### Inputs / Fields
 - **Style:** campi di Nuxt UI, etichetta sopra, asterisco sui campi obbligatori.
@@ -176,11 +176,12 @@ Binario Cielo pallido alto 10px con riempimento Cielo che si scala in orizzontal
 - **Do** usare Cielo profondo (#1f4a76) per i fondi pieni e Cielo (#2a5a8c) per le azioni sui fondi chiari.
 - **Do** tenere Miele (#f4b942) solo su fondi scuri, come azione o conferma.
 - **Do** usare cifre tabulari per ogni importo e millesimo.
-- **Do** dare ai controlli raggio 8px e ai pannelli 16px.
+- **Do** dare ai controlli raggio 4px e ai pannelli 8px.
 - **Do** verificare ≥4,5:1 sul testo su fondo colorato.
 
 ### Don't:
 - **Don't** usare sfumature, testo sfumato, vetro o ombre decorative.
 - **Don't** usare un blu elettrico o un giallo saturo: sono stati scartati come poco professionali; il verde petrolio è stato scartato perché troppo verde.
 - **Don't** usare Miele su fondi chiari né testo bianco su un pulsante bianco: su fondo scuro l'outline resta trasparente.
+- **Don't** usare angoli oltre 8px né forme a pillola: il carattere è sobrio, non morbido.
 - **Don't** centrare i titoli di sezione.

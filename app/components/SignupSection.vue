@@ -30,7 +30,7 @@ async function onSubmit() {
         <h2 class="text-4xl font-extrabold sm:text-5xl">Il prossimo riparto, già pronto.</h2>
         <p class="mt-4 max-w-md text-lg text-white/85">Crea l’account e importa un condominio. 14 giorni gratis, senza carta di credito.</p>
       </div>
-      <UForm :schema="schema" :state="state" class="space-y-5 rounded-2xl bg-white p-7 text-ink" @submit="onSubmit">
+      <UForm :schema="schema" :state="state" class="space-y-5 rounded-lg bg-white p-7 text-ink" @submit="onSubmit">
         <UFormField name="nome" label="Nome e cognome" required>
           <UInput v-model="state.nome" autocomplete="name" size="xl" class="w-full" />
         </UFormField>

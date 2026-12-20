@@ -47,7 +47,7 @@ const eur = (c: number) => (c / 100).toLocaleString('it-IT', { style: 'currency'
       </div>
 
       <div class="lg:col-span-7">
-        <div class="rounded-2xl bg-white p-5 text-ink shadow-2xl shadow-ink/30 sm:p-7">
+        <div class="rounded-lg bg-white p-5 text-ink shadow-2xl shadow-ink/30 sm:p-7">
           <div class="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p class="text-sm font-medium text-muted">Spesa da ripartire</p>
@@ -62,8 +62,8 @@ const eur = (c: number) => (c / 100).toLocaleString('it-IT', { style: 'currency'
               <span class="text-sm font-semibold">{{ r.u }}</span>
               <span class="hidden truncate text-sm text-muted sm:block">{{ r.n }}</span>
               <div class="flex items-center gap-2">
-                <div class="h-2.5 flex-1 rounded-full bg-petrol-100">
-                  <div class="h-full origin-left rounded-full bg-petrol-600 transition-transform duration-300 ease-out motion-reduce:transition-none" :style="{ transform: `scaleX(${r.w})` }" />
+                <div class="h-2.5 flex-1 rounded-sm bg-petrol-100">
+                  <div class="h-full origin-left rounded-sm bg-petrol-600 transition-transform duration-300 ease-out motion-reduce:transition-none" :style="{ transform: `scaleX(${r.w})` }" />
                 </div>
                 <span class="w-14 text-right text-xs text-muted tnum">{{ r.m }}‰</span>
               </div>
