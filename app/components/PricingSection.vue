@@ -1,11 +1,5 @@
 <script setup lang="ts">
-// shortcut: listino copiato da condomini-app #32, ancora da confermare (#41); aggiornarlo a mano se cambia
-const tiers = [
-  { name: 'S', units: '1–12', price: '2 €' },
-  { name: 'M', units: '13–40', price: '6 €' },
-  { name: 'L', units: '41–120', price: '15 €' },
-  { name: 'XL', units: 'oltre 120', price: '30 €' }
-]
+import { tiers, billing } from '~/data/pricing'
 const included = [
   'Condomìni illimitati',
   'Tabelle millesimali illimitate',
@@ -41,7 +35,7 @@ const included = [
             </tr>
           </tbody>
         </table>
-        <p class="mt-4 text-sm text-muted">Prezzi per condominio, IVA esclusa, fatturati una volta l'anno.</p>
+        <p class="mt-4 text-sm text-muted">Prezzi per condominio, IVA esclusa, fatturati {{ billing }}.</p>
         <UButton to="#prova" label="Prova 14 giorni gratis" size="xl" block class="mt-6" />
       </div>
     </UContainer>
