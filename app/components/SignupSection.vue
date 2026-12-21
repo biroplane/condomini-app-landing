@@ -13,13 +13,25 @@ const fasce = ['1–5 condomìni', '6–20 condomìni', '21–50 condomìni', 'P
 const loading = ref(false)
 const toast = useToast()
 
-// shortcut: invio simulato, sostituire con la chiamata al backend di registrazione
+const botField = ref('')
+
+// Netlify Forms: il form statico di rilevamento è in public/forms.html
 async function onSubmit() {
   loading.value = true
-  await new Promise(r => setTimeout(r, 700))
-  loading.value = false
-  toast.add({ title: 'Richiesta inviata', description: 'Controlla la tua email per attivare la prova.', color: 'success', icon: 'i-lucide-check' })
-  Object.assign(state, { nome: '', email: '', condomini: undefined })
+  try {
+    const res = await fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ 'form-name': 'registrazione', 'bot-field': botField.value, nome: state.nome ?? '', email: state.email ?? '', condomini: state.condomini ?? '' }).toString()
+    })
+    if (!res.ok) throw new Error(String(res.status))
+    toast.add({ title: 'Richiesta inviata', description: 'Ti contatteremo presto via email per attivare la prova.', color: 'success', icon: 'i-lucide-check' })
+    Object.assign(state, { nome: '', email: '', condomini: undefined })
+  } catch {
+    toast.add({ title: 'Invio non riuscito', description: 'Qualcosa è andato storto. Riprova tra poco.', color: 'error', icon: 'i-lucide-circle-alert' })
+  } finally {
+    loading.value = false
+  }
 }
 </script>
 
@@ -40,7 +52,8 @@ async function onSubmit() {
         <UFormField name="condomini" label="Quanti condomìni amministri?" required>
           <USelect v-model="state.condomini" :items="fasce" placeholder="Scegli una fascia" size="xl" class="w-full" />
         </UFormField>
-        <UButton type="submit" label="Inizia la prova gratuita" size="xl" block :loading="loading" />
+        <p class="hidden" aria-hidden="true"><label>Non compilare: <input v-model="botField" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <UButton type="submit" label="Inizia la prova gratuita" size="xl" block :loading="loading" :disabled="loading" />
       </UForm>
     </UContainer>
   </section>
