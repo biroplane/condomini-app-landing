@@ -43,7 +43,7 @@ pnpm preview    # anteprima della build
 
 ## Da completare prima della pubblicazione
 
-- **Form di iscrizione:** l'invio è simulato in `app/components/SignupSection.vue` (mostra solo un avviso). Va collegato a un backend di registrazione.
+- **Form di iscrizione:** l'invio usa Netlify Forms (`app/components/SignupSection.vue` + form di rilevamento in `public/forms.html`). Funziona solo dopo il deploy su Netlify: le richieste compaiono in Netlify > Forms ("registrazione"). Resta da configurare la notifica email e il flusso di attivazione della prova.
 - **Contenuti:** nome, prezzi, claim e funzioni sono segnaposto da confermare.
 - **Pubblico:** `PRODUCT.md` indica studi con collaboratori, mentre i testi parlano a un amministratore singolo.
 - **Testimonianze:** non ci sono, volutamente; non vanno inventate.

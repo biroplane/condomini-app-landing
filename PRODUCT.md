@@ -29,7 +29,7 @@ Spese ripartite con tabelle millesimali diverse (generale, scale, ascensore, ris
 ## Capabilities and Constraints
 
 Funzioni descritte nella landing (non confermate come esistenti): ripartizione per tabella millesimale, solleciti automatici, preventivo e consuntivo, anagrafica proprietari e inquilini, assemblee, scadenze fiscali, import Excel/CSV.
-Decisioni aperte: nome "Millesimo" provvisorio; prezzo a taglie per condominio (S 2 €, M 6 €, L 15 €, XL 30 € al mese, fatturazione annuale) da confermare; claim su GDPR, dati in Europa e backup giornalieri da verificare o togliere; il form di iscrizione è simulato (nessun backend); non è confermato che il prodotto sia già lanciato.
+Decisioni aperte: nome "Millesimo" provvisorio; prezzo a taglie per condominio (S 2 €, M 6 €, L 15 €, XL 30 € al mese, fatturazione annuale) da confermare; claim su GDPR, dati in Europa e backup giornalieri da verificare o togliere; il form di iscrizione usa Netlify Forms (nessun backend proprio, nessuna attivazione automatica della prova); non è confermato che il prodotto sia già lanciato.
 
 ## Brand Commitments
 
