@@ -1,5 +1,5 @@
 // Blocca i crawler AI con 403. Tenere allineato l'elenco con public/robots.txt.
-// shortcut: filtro sul solo User-Agent, aggirabile da bot che si camuffano; per un blocco più forte usare le regole bot del WAF di Netlify.
+// Filtro sul solo User-Agent, aggirabile: vedi README, sezione "Blocco dei bot AI".
 const AI_BOTS = new RegExp(
   "GPTBot|ChatGPT-User|OAI-SearchBot|ClaudeBot|Claude-Web|Claude-User|Claude-SearchBot|anthropic-ai|Google-Extended|Google-CloudVertexBot|GoogleOther|CCBot|PerplexityBot|Perplexity-User|Bytespider|Amazonbot|Applebot-Extended|meta-externalagent|meta-externalfetcher|FacebookBot|cohere-ai|cohere-training-data-crawler|Diffbot|ImagesiftBot|omgili|omgilibot|YouBot|Timpibot|DuckAssistBot|MistralAI-User|AI2Bot|Ai2Bot-Dolma|Kangaroo Bot|PetalBot|Scrapy|img2dataset|Webzio-Extended|VelenPublicWebCrawler|SemrushBot-OCOB|FriendlyCrawler|Sidetrade indexer bot|PanguBot|ICC-Crawler",
   'i'

@@ -43,10 +43,27 @@ pnpm preview    # anteprima della build
 
 ## Da completare prima della pubblicazione
 
-- **Form di iscrizione:** l'invio è simulato in `app/components/SignupSection.vue` (mostra solo un avviso). Va collegato a un backend di registrazione.
+- **Form di iscrizione:** l'invio usa Netlify Forms (`app/components/SignupSection.vue` + form di rilevamento in `public/forms.html`). Funziona solo dopo il deploy su Netlify: le richieste compaiono in Netlify > Forms ("registrazione"). Resta da configurare la notifica email e il flusso di attivazione della prova.
 - **Contenuti:** nome, prezzi, claim e funzioni sono segnaposto da confermare.
 - **Pubblico:** `PRODUCT.md` indica studi con collaboratori, mentre i testi parlano a un amministratore singolo.
 - **Testimonianze:** non ci sono, volutamente; non vanno inventate.
+
+## Blocco dei bot AI
+
+Tre livelli, tutti basati su dichiarazioni del client e quindi non vincolanti:
+
+- `public/robots.txt`: chiede ai crawler AI noti di non scansionare il sito. È una richiesta, i bot scorretti la ignorano.
+- `noai, noimageai`: meta tag `robots` (in `nuxt.config.ts`) e header `X-Robots-Tag` (in `netlify.toml`). Anche questo è un segnale volontario.
+- `netlify/edge-functions/block-ai-bots.ts`: risponde 403 se lo User-Agent corrisponde all'elenco dei bot AI (da tenere allineato con `robots.txt`).
+
+**Limite:** l'edge function guarda solo lo User-Agent, che un bot può falsificare, quindi chi si camuffa la aggira. Per un blocco più robusto si usano le regole bot del WAF di Netlify. Disponibilità e costo dipendono dal piano Netlify: da controllare.
+
+Passi manuali nella dashboard Netlify (i nomi delle voci possono cambiare):
+
+1. Apri il sito su Netlify e vai nelle impostazioni di sicurezza/firewall (WAF).
+2. Verifica che il tuo piano includa le regole bot; in caso contrario, resta il filtro per User-Agent.
+3. Attiva le regole di blocco/sfida per i bot e i crawler AI.
+4. Dopo il deploy, controlla i log per accertarti che i visitatori reali non vengano bloccati.
 
 ## Design
 
